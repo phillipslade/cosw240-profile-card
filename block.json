@@ -1,0 +1,11 @@
+{
+  "apiVersion": 3,
+  "name": "cosw240/profile-card",
+  "version": "1.0.0",
+  "title": "Profile Card",
+  "category": "widgets",
+  "icon": "id",
+  "description": "A profile card with a photo, name, title, and biography.",
+  "textdomain": "cosw240-profile-card",
+  "editorScript": "file:./index.js"
+}
