@@ -7,5 +7,6 @@
   "icon": "id",
   "description": "A profile card with a photo, name, title, and biography.",
   "textdomain": "cosw240-profile-card",
-  "editorScript": "file:./index.js"
+  "editorScript": "file:./index.js",
+  "style": "file:./style.css"
 }

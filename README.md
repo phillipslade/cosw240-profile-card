@@ -1,6 +1,6 @@
 # Profile Card Block
 
-A simple WordPress block that allows users to display a person's picture, name, title, and short biography in a profile card.
+A simple WordPress block that allows users to display a person's picture, name, professional title, and short biography in a profile card.
 
 **Author:** Phillip Slade  
 **Course:** COSW 240  
@@ -8,32 +8,31 @@ A simple WordPress block that allows users to display a person's picture, name, 
 
 ## Overview
 
-The goal of this project is to create a simple profile card that can be added to a WordPress page or post. It could be used to introduce an author, employee, or team member.
+The Profile Card Block allows WordPress editors to add a person's information to a page or post in one organized layout. It could be used to introduce an author, employee, team member, or other individual. Instead of manually creating and styling each profile, editors can use one reusable block.
 
 ## Features
 
-- Add a profile picture.
-- Enter a person's name.
-- Enter their title or position.
+- Upload or select a profile picture from the WordPress Media Library.
+- Enter and edit a person's name.
+- Enter a professional title or position.
 - Add a short biography.
-- Display everything together in one card.
+- Display the information together in a styled profile card.
 
-## How It Will Work: For the User
+## How It Will Work
 
-The user will add the Profile Card block to a WordPress page or post. They will be able to select a picture and enter the person's information. The block will display that information in a simple card.
+### For the User
 
-## How It Will Work: Behind the Scenes
+The editor adds the Profile Card block from the WordPress block inserter while editing a page or post. They can upload a picture and enter the person's name, professional title, and biography directly in the block. Once saved, the information appears together in a profile card on the front end of the website.
 
-The block will use basic WordPress block editor tools to let users enter information and select an image.
+### Behind the Scenes
 
-I plan to use:
-
-- `block.json` to describe the block.
-- `index.js` to handle the block's editing and display.
-- `RichText` for the text fields.
-- `MediaUpload` to select a profile picture.
-- `style.css` to control the card's appearance.
-- A PHP file to register the block with WordPress.
+- `block.json` defines the block's name, title, category, description, and editor script.
+- The PHP plugin file registers the block with WordPress using `register_block_type()` and the `init` action.
+- `index.js` controls the block's editing and saved output.
+- Block attributes store the name, title, biography, image URL, and image ID.
+- `RichText` provides editable text fields in the block editor.
+- `MediaUpload` allows editors to select an image from the WordPress Media Library.
+- `style.css` controls the profile card's appearance.
 
 ## Planned File Structure
 
@@ -49,22 +48,21 @@ cosw240-profile-card/
 
 ## Project Milestones
 
-- [x] Choose a project idea.
-- [x] Create a GitHub repository.
-- [ ] Research the basic WordPress block documentation.
-- [ ] Set up the basic block files.
-- [ ] Add the picture and text fields.
-- [ ] Style the profile card.
-- [ ] Test the block in WordPress.
+- [x] Choose a project idea and research WordPress block development.
+- [x] Create a GitHub repository and project files.
+- [x] Register the block and make it available in the block inserter.
+- [x] Add editable text fields and Media Library image selection.
+- [x] Style the profile card.
+- [x] Test the block in WordPress and verify its front-end display.
+- [ ] Complete final testing and prepare the project for submission.
 
 ## Questions and Challenges
 
-- How do I add an image from the WordPress Media Library?
-- How do I make the information appear correctly in the profile card?
-- How do I style the card so it looks clean and organized?
+One challenge was learning how to connect the block's editable fields to the information displayed on the front end. I also needed to understand how the WordPress Media Library works with block attributes and how CSS affects the block's appearance in both the editor and on the website.
 
 ## Resources
 
 - [WordPress Block Editor Handbook](https://developer.wordpress.org/block-editor/)
 - [WordPress Block Metadata](https://developer.wordpress.org/block-editor/reference-guides/block-api/block-metadata/)
 - [WordPress RichText Documentation](https://developer.wordpress.org/block-editor/reference-guides/richtext/)
+- [WordPress MediaUpload Component](https://developer.wordpress.org/block-editor/reference-guides/packages/packages-block-editor/#mediaupload)
