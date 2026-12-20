@@ -66,3 +66,38 @@ One challenge was learning how to connect the block's editable fields to the inf
 - [WordPress Block Metadata](https://developer.wordpress.org/block-editor/reference-guides/block-api/block-metadata/)
 - [WordPress RichText Documentation](https://developer.wordpress.org/block-editor/reference-guides/richtext/)
 - [WordPress MediaUpload Component](https://developer.wordpress.org/block-editor/reference-guides/packages/packages-block-editor/#mediaupload)
+
+## Current Status
+
+The Profile Card Block is registered and available in the WordPress block inserter. Editors can add the block, select a profile image, enter profile information, and view the saved profile card on the front end.
+
+## Installation
+
+1. Copy the `cosw240-profile-card` folder into the WordPress `wp-content/plugins/` directory.
+2. In the WordPress dashboard, navigate to Plugins.
+3. Activate the Profile Card Block plugin.
+4. Open a page or post and insert the Profile Card block.
+
+## Current File Structure
+
+```text
+cosw240-profile-card/
+├── .gitignore
+├── README.md
+├── cosw240-profile-card.php
+├── block.json
+├── index.js
+├── index.asset.php
+└── style.css
+```
+
+## Testing
+
+- Confirmed that the plugin activates successfully.
+- Confirmed that the Profile Card block appears in the block inserter.
+- Tested adding profile information and selecting an image.
+- Confirmed that the saved profile card displays on the front end.
+
+## Next Milestone
+
+Complete final testing on a clean WordPress installation and prepare the installable plugin ZIP for submission.
