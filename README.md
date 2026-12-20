@@ -54,6 +54,7 @@ cosw240-profile-card/
 - [x] Add editable text fields and Media Library image selection.
 - [x] Style the profile card.
 - [x] Test the block in WordPress and verify its front-end display.
+- [x] Complete the working alpha version with all planned editor controls.
 - [ ] Complete final testing and prepare the project for submission.
 
 ## Questions and Challenges
@@ -101,3 +102,32 @@ cosw240-profile-card/
 ## Next Milestone
 
 Complete final testing on a clean WordPress installation and prepare the installable plugin ZIP for submission.
+
+## Alpha Status
+
+The alpha version of the Profile Card Block is working on my local WordPress site.
+
+### What Works
+
+- The plugin activates successfully.
+- The Profile Card block appears in the block inserter.
+- Users can upload or select a profile picture.
+- Users can edit the name, professional title, and biography.
+- The block saves and displays correctly on the front end.
+- Basic CSS styling is applied to the profile card.
+
+### Placeholders and Remaining Work
+
+- The test profile uses sample content and a temporary image.
+- Final styling and layout improvements are still planned.
+
+### Known Issues
+
+- No functional issues observed during the latest local test.
+- Installation on a second WordPress site has not yet been tested.
+
+### Next Steps
+
+- Refine the profile card styling.
+- Test the layout on different screen sizes.
+- Complete final testing and prepare the final version for submission.
